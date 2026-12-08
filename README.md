@@ -65,6 +65,19 @@ parameters in findings.
 See the [Query Plan Guard guide](docs/query-plan-guard.md) for safe plan capture,
 policy design, and CI examples.
 
+## Runnable showcase: SQLite Commit Check
+
+SQLite Commit Check demonstrates how to verify a committed test-result update
+from a fresh connection and assert that a subsequent rollback leaves it intact.
+It runs against a disposable synthetic ledger using Python's standard library.
+
+```bash
+python3 -B examples/sqlite-commit-check/commit_check.py
+```
+
+See the [SQLite Commit Check guide](examples/sqlite-commit-check/README.md) for
+the transaction sequence, expected output, and automated tests.
+
 ## Platform capabilities
 
 | Area | Capability |
