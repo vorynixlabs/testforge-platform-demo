@@ -25,3 +25,10 @@ jobs:
         run: node src/cli.js examples/sample-test-report.json
       - name: Verify the query plan example
         run: node src/plan-cli.js --policy examples/query-plan-policy.json examples/postgres-explain.json
+
+  sqlite-persistence:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify SQLite persistence and failure cases
+        run: python3 -B -m unittest discover -s examples/sqlite-commit-check -v
