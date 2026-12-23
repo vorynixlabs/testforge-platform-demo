@@ -78,6 +78,20 @@ python3 -B examples/sqlite-commit-check/commit_check.py
 See the [SQLite Commit Check guide](examples/sqlite-commit-check/README.md) for
 the transaction sequence, expected output, and automated tests.
 
+## Runnable showcase: Compose Startup Check
+
+Compose Startup Check validates the running and health state of a required
+Docker Compose service from a status snapshot. It includes synthetic examples
+and an isolated PostgreSQL dependency for a live check.
+
+```bash
+python3 -B examples/compose-startup-check/startup_check.py catalog-db \
+  < examples/compose-startup-check/healthy.json
+```
+
+See the [Compose Startup Check guide](examples/compose-startup-check/README.md)
+for exit codes, tests and the live Compose workflow.
+
 ## Platform capabilities
 
 | Area | Capability |
