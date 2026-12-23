@@ -1,0 +1,2 @@
+{"Service":"catalog-db","State":"running","Health":"starting"}
+{"Service":"seed","State":"exited","Health":""}
